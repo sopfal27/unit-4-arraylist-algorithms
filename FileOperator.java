@@ -1,6 +1,7 @@
 import java.util.ArrayList;
 import java.util.Scanner;
 import java.io.*;
+
 public class FileOperator{
   private static File myFile;
   private static Scanner fileReader;
